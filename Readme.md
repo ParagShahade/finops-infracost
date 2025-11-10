@@ -1,7 +1,7 @@
----
-title: Automate Cloud Cost Visibility in PRs with Infracost and GitHub Actions
-description: A practical walkthrough of a GitHub Actions workflow that comments cloud cost diffs on pull requests and keeps your default branch in sync with Infracost Cloud.
----
+
+# Automate Cloud Cost Visibility in PRs with Infracost and GitHub Actions
+### A practical walkthrough of a GitHub Actions workflow that comments cloud cost diffs on pull requests and keeps your default branch in sync with Infracost Cloud.
+
 
 ## Why show costs in your PRs
 Infra changes can increase your cloud bill, but you often find out too late. Infracost adds a cost “diff” next to your code diff in pull requests. This helps reviewers see the price impact before merging.
